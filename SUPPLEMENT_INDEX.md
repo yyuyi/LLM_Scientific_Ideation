@@ -17,7 +17,7 @@ Download all eight `study_*.zip` parts and run `python unpack_release.py` as des
 | S9 | Evidence-packet characteristics | `results/supplementary/s10_packet_characteristics.csv`, `s10_packet_record_detail.csv`, `s10_bm25_by_rank.csv` and `s10_packet_characteristics_summary.json` |
 | S10 | FINER reliability | `results/supplementary/s11_icc_four_variants.csv` |
 | S11 | All primary FINER contrasts and global tests | `results/supplementary/s12_complete_finer_contrasts.csv` and `s12_global_workflow_tests.csv` |
-| S12 | FINER model diagnostics | `results/supplementary/s13_primary_model_diagnostics.csv`, `s13_composite_model_diagnostics.csv`, `s13_proportional_odds_diagnostics.csv` and `s13_workflow_by_domain_tests.csv` |
+| S12 | FINER model diagnostics | `results/supplementary/s13_primary_model_diagnostics.csv`, `s13_composite_model_diagnostics.csv`, `s13_proportional_odds_diagnostics.csv`, `s13_ethics_sparse_category_diagnostic.csv` and `s13_workflow_by_domain_tests.csv` |
 | S13 | Idea-level and presentation-order sensitivity | `results/supplementary/s14_idea_level_global_tests.csv`, `s14_idea_level_contrasts.csv`, `s14_idea_level_estimated_means.csv` and `s14_presentation_order_sensitivity.csv` |
 
 The primary FINER file contains all 36 comparisons: six workflow contrasts for each of the five dimensions and the composite. For dimensions, use `odds_ratio`, `or_ci95_low` and `or_ci95_high`; for the composite, use the mean difference in `estimate` and its `ci95_low`/`ci95_high` interval. Both raw and Holm-adjusted P values are included.
