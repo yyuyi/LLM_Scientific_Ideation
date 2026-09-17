@@ -4,7 +4,7 @@ Study materials for **Evidence-Grounded Scientific Ideation with LLMs in Public 
 
 Study data updated 13 September 2026; supplementary index updated 14 September 2026.
 
-This private repository contains the study code and disclosure materials. The original implementation is from the [Scientific_Ideation project](https://github.com/JinYuanLi0012/Scientific_Ideation), with contributor attribution retained.
+This repository contains the code, prompts, data, and analysis materials accompanying the manuscript.
 
 ## Download and use
 
