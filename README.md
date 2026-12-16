@@ -1,22 +1,20 @@
-# LLM Scientific Ideation
+# Evidence-Grounded Scientific Ideation with LLMs in Public Health and Social Work
 
-Study materials for **Evidence-Grounded Scientific Ideation with LLMs in Public Health and Social Work**, covering 1,500 seed articles, 6,000 generated ideas, five domains and four workflows.
+This repository accompanies a comparison of four ways to generate research ideas across five public health and social work domains. The study paired the four workflows on 300 seed selections per domain, yielding 6,000 ideas.
 
-Study data updated 13 September 2026; supplementary index updated 14 September 2026.
+## Getting started
 
-This repository contains the code, prompts, data, and analysis materials accompanying the manuscript.
-
-## Download and use
-
-Select **Code → Download ZIP**, extract the download, then run:
+Select **Code → Download ZIP** and extract the download. Leave the eight `study_*.zip` archives together. From the repository directory, run the following commands with Python 3.11 or later.
 
 ```bash
 python unpack_release.py
 python scripts/verify_release.py
 ```
 
-Keep all eight `study_*.zip` files together. The first command extracts the study files; the second checks the data and reported results.
+The first command unpacks the study files. The second checks the archived labels, ratings and reported counts. Both run offline using the Python standard library.
 
-The package includes code, prompts, generated ideas, automated labels, bibliographic identifiers, 1,000 FINER ratings of 200 ideas, the completed 50-case future-alignment audit, the completed 100-case held-out/PICO audit, repeated-evaluation results and supplementary tables. Both reviewers' completed assessments are retained separately for each human audit. The future-alignment data include the two original questions and a separate joint sensitivity analysis.
+## Finding the materials
 
-Use the [supplementary material index](SUPPLEMENT_INDEX.md) to locate the submitted tables, corpus counts, audit details, complete FINER results and prompts. See **study_README.md** after extraction for analysis commands and methods. The protocol directory describes the completed human evaluations and confirmed expert procedures. Literature abstracts and original reviewer workbooks are not included.
+- The [supplementary index](SUPPLEMENT_INDEX.md) maps Tables S1–S13 to data files and analysis scripts.
+- After extraction, open `study_README.md` for installation and analysis commands.
+- The package includes the prompts, generated ideas, source identifiers, automated evaluations, 1,000 FINER ratings and two human audits covering 50 idea–study pairs and 100 ideas.
